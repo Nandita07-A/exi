@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+backend/instance/
+*.sqlite3
+*.db
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Uploads (runtime user content)
+backend/uploads/*
+!backend/uploads/.gitkeep
+!backend/uploads/models/
+backend/uploads/models/*.pt
+backend/uploads/models/*.onnx
+backend/uploads/models/*.pth
+
+# Secrets
+.env
+.env.local
+*.pem
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
